@@ -7,6 +7,8 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-tayyab8315-181717?style=for-the-badge&logo=github)](https://github.com/tayyab8315)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tayyabjameel8315@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad_Tayyab-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-tayyab-8315l)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat_with_me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923096829592)
 
 Lahore, Pakistan
 
@@ -108,7 +110,9 @@ September 2019 – July 2023
 
 Interested in building secure enterprise software, practical AI systems and intelligent automation.
 
-**Email:** [tayyabjameel8315@gmail.com](mailto:tayyabjameel8315@gmail.com)
+**Email:** [tayyabjameel8315@gmail.com](mailto:tayyabjameel8315@gmail.com)  
+**WhatsApp:** [+92 309 6829592](https://wa.me/923096829592)  
+**LinkedIn:** [Muhammad Tayyab](https://www.linkedin.com/in/muhammad-tayyab-8315l)
 
 ---
 
