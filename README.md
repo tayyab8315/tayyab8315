@@ -18,7 +18,7 @@ Lahore, Pakistan
 
 ## About Me
 
-Software Engineer with **3+ years of experience** in full-stack and enterprise application development, primarily specializing in **PHP, Laravel, JavaScript and Oracle SQL**. I build scalable enterprise modules, financial reporting systems, HRMS applications, REST APIs and secure backend architectures. My additional specialization is Generative AI and LLM engineering, including LangGraph, RAG, agentic workflows and defensive Text-to-SQL.
+Software Engineer with **3+ years of hands-on experience** in full-stack and enterprise application development. Experienced in PHP, Laravel, JavaScript, React.js, Oracle SQL, scalable backend systems, and AI-powered application development using Python, LangChain, LangGraph, RAG, Agentic RAG, multi-agent workflows and Text-to-SQL. Proven experience building enterprise HRMS modules, financial reporting systems, role-aware AI assistants and intelligent data-processing solutions, with a focus on security, scalability, performance and maintainable architecture.
 
 ## Technology Stack
 
