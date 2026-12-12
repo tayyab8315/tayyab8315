@@ -1,9 +1,9 @@
 <div align="center">
 
 # Hi, I'm Muhammad Tayyab 👋
-### Software Engineer | Generative AI & LLM Engineering
+### Software Engineer | Laravel & PHP Developer | Generative AI Engineering
 
-**Enterprise applications · Intelligent AI agents · Scalable backend systems**
+**Laravel & PHP · Enterprise applications · Scalable backend systems · AI integration**
 
 [![GitHub](https://img.shields.io/badge/GitHub-tayyab8315-181717?style=for-the-badge&logo=github)](https://github.com/tayyab8315)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tayyabjameel8315@gmail.com)
@@ -18,23 +18,11 @@ Lahore, Pakistan
 
 ## About Me
 
-Software Engineer with **3+ years of experience** in full-stack and enterprise application development, specializing in scalable backend systems and AI-powered business solutions. I build role-aware AI assistants, agentic workflows, retrieval-augmented generation systems and defensive Text-to-SQL pipelines, with a focus on security, performance and maintainability.
+Software Engineer with **3+ years of experience** in full-stack and enterprise application development, primarily specializing in **PHP, Laravel, JavaScript and Oracle SQL**. I build scalable enterprise modules, financial reporting systems, HRMS applications, REST APIs and secure backend architectures. My additional specialization is Generative AI and LLM engineering, including LangGraph, RAG, agentic workflows and defensive Text-to-SQL.
 
 ## Technology Stack
 
-### Generative AI & Automation
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-23395B?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=flat-square)
-![Agentic RAG](https://img.shields.io/badge/Agentic_RAG-7851A9?style=flat-square)
-![Text to SQL](https://img.shields.io/badge/Text--to--SQL-4479A1?style=flat-square)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n)
-
-Multi-agent workflows · Tool calling · LLM API integration · Prompt engineering · AI chatbots
-
-### Full-Stack & Backend
+### Core Expertise — Laravel, PHP & Full-Stack Development
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
@@ -53,6 +41,18 @@ REST APIs · HTML5 · CSS3 · jQuery · AJAX · OOP · RBAC · Modular architect
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket)
+
+### Additional Specialization — Generative AI & Automation
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-23395B?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=flat-square)
+![Agentic RAG](https://img.shields.io/badge/Agentic_RAG-7851A9?style=flat-square)
+![Text to SQL](https://img.shields.io/badge/Text--to--SQL-4479A1?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n)
+
+Multi-agent workflows · Tool calling · LLM API integration · Prompt engineering · AI chatbots
 
 ## Professional Experience
 
@@ -108,7 +108,7 @@ September 2019 – July 2023
 
 ## Let's Connect
 
-Interested in building secure enterprise software, practical AI systems and intelligent automation.
+Focused on Laravel and PHP enterprise development, scalable backend systems, and AI-powered business integrations.
 
 **Email:** [tayyabjameel8315@gmail.com](mailto:tayyabjameel8315@gmail.com)  
 **WhatsApp:** [+92 309 6829592](https://wa.me/923096829592)  
