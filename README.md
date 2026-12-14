@@ -98,7 +98,7 @@ September 2019 – July 2023
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=tayyab8315&theme=github-dark-blue&hide_border=true)
+[![Tayyab's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tayyab8315&theme=github-compact&hide_border=true)](https://github.com/tayyab8315)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tayyab8315&layout=compact&theme=github_dark&hide_border=true)
 
