@@ -87,7 +87,7 @@ Multi-agent workflows · Tool calling · LLM API integration · Prompt engineeri
 | Help Desk | Ticket lifecycle, assignments, notifications, role-based access and AJAX updates. |
 | Fruitables | Grocery e-commerce platform with product management, cart and order processing. |
 
-[Security Operations AI — public repository (work in progress)](https://github.com/tayyab8315/security-operations-ai-12-dec-2026)
+[Security Operations AI](https://github.com/tayyab8315/security-operations-ai-12-dec-2026)
 
 ## Education
 
@@ -98,7 +98,7 @@ September 2019 – July 2023
 
 <div align="center">
 
-[![Tayyab's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tayyab8315&theme=github-compact&hide_border=true)](https://github.com/tayyab8315)
+![Tayyab's GitHub Contributions](https://ghchart.rshah.org/409ba5/tayyab8315)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tayyab8315&layout=compact&theme=github_dark&hide_border=true)
 
