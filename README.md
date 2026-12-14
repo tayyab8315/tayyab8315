@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Muhammad Tayyab 👋
+# Muhammad Tayyab 👋
 ### Software Engineer | Laravel & PHP Developer | Generative AI Engineering
 
 **Laravel & PHP · Enterprise applications · Scalable backend systems · AI integration**
