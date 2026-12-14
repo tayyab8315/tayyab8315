@@ -98,7 +98,6 @@ September 2019 – July 2023
 <div align="center">
 
 ![GitHub Contributions](https://github-readme-streak-stats.herokuapp.com/?user=tayyab8315&theme=github-dark-blue&hide_border=true&hide_current_streak=true&hide_longest_streak=true)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tayyab8315&layout=compact&theme=github_dark&hide_border=true)
 
 </div>
